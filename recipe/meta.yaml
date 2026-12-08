@@ -1,4 +1,4 @@
-{% set version = "13.5.0" %}
+{% set version = "13.5.1" %}
 
 package:
   name: cuda-libraries-static
@@ -14,19 +14,19 @@ build:
 
 requirements:
   run:
-    - cuda-cudart-static 13.5.37
-    - cuda-culibos-static 13.5.25    # [linux]
-    - cuda-nvrtc-static 13.5.37
-    - libcublas-static 13.10.0.20      # [linux]
-    - libcufft-static 12.5.0.14      # [linux]
-    - libcufile-static 1.20.0.107       # [linux]
-    - libcurand-static 10.4.5.25    # [linux]
-    - libcusolver-static 12.4.1.2  # [linux]
-    - libcusparse-static 12.9.4.2  # [linux]
-    - libnpp-static 13.2.0.93         # [linux]
-    - libnvfatbin-static 13.5.37
-    - libnvjitlink-static 13.5.37
-    - libnvjpeg-static 13.3.2.43     # [linux]
+    - cuda-cudart-static 13.5.76
+    - cuda-culibos-static 13.5.76    # [linux]
+    - cuda-nvrtc-static 13.5.79
+    - libcublas-static 13.11.0.59      # [linux]
+    - libcufft-static 12.5.0.65      # [linux]
+    - libcufile-static 1.20.1.14       # [linux]
+    - libcurand-static 10.4.5.76    # [linux]
+    - libcusolver-static 12.4.2.4  # [linux]
+    - libcusparse-static 12.9.8.2  # [linux]
+    - libnpp-static 13.3.0.6         # [linux]
+    - libnvfatbin-static 13.5.76
+    - libnvjitlink-static 13.5.79
+    - libnvjpeg-static 13.3.3.94     # [linux]
 
 test:
   commands:
